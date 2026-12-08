@@ -1,0 +1,20 @@
+{
+  "name": "periodic_table_cli",
+  "package": "periodic-table-cli",
+  "version": "1.0.0",
+  "title": "مكتبة periodic_table_cli للغة APL",
+  "description": "مكتبة periodic_table_cli للغة APL. كلمات عربية للغة APL تلف حزمة periodic_table_cli.",
+  "entry": "periodic_table_cli_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "periodic-table-cli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "periodic_table_cli"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-periodic_table_cli"
+}
