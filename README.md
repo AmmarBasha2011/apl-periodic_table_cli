@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة periodic_table_cli للغة APL
 
 مكتبة periodic_table_cli للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `periodic_table_cli`.
